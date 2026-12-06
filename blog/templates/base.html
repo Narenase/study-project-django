@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}Учебный проект{% endblock %}</title>
+    {% load static %}
+<link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+<header>
+        <nav class="menu">
+         <ul>
+            <li><a href="/">Главная</a></li>
+            <li><a href="/about_blog">О блоге</a></li>
+            <li><a href="/post_page">Посты</a></li>
+         </ul>
+        </nav>
+        <h1 class="title"> Блог А. Блока </h1>
+    </header>
+
+<main>
+    {% block content %}
+    <h2 class="subtitle">Главная</h2>
+    <img  src="{% static 'image.jpg' %}" alt="" class="center-img">
+    <p class="text">Александр Блок кажется возвышенным и недосягаемым гением. Мы видим в нем почти мифическую фигуру, и сложно представить, что у этого человека были свои привычки, слабости и увлечения! А ведь на самом деле поэт был гораздо интереснее образа, знакомого нам по школьному учебнику.</p>
+    {% endblock %}
+  </main>
+
+  <footer>
+    <p>© 2026 Все права защищены.</p>
+  </footer>
+</body>
+</html>

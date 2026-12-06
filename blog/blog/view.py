@@ -1,4 +1,22 @@
-from django.http import HttpResponse
+from pydoc import browse
 
-def hello_page(request):
-    return HttpResponse("<h1>Hello, world!</h1>")
+from django.http import HttpResponse
+from django.shortcuts import render
+
+
+def main_page(request):
+    title = "Главная"
+    return render(request, "./base.html")
+
+
+def about_blog(request):
+    title = "О блоге"
+    return render(request, "./about_blog.html")
+
+
+def post_page (request):
+    title = "Страница поста"
+    return render(request, "./post_page.html")
+
+def reviews (request):
+    return HttpResponse("<h1>Отзывы</h1>")

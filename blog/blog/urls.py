@@ -15,8 +15,11 @@ Including another URLconf
     2. Add a URL to urlpatterns:  path('blog/', include('blog.urls'))
 """
 from django.urls import path
-from .view import hello_page
+from .view import *
 
 urlpatterns = [
-    path('', hello_page),
+    path('', main_page),
+    path('about_blog/', about_blog),
+    path('post_page/', post_page),
+    path('reviews/', reviews),
 ]
