@@ -4,9 +4,15 @@
 
 {% block content %}
 <h2 class="subtitle">Отзывы</h2>
-<p class="text">Иван Иванов: "Поэмы Александра Блока — прежде всего «Двенадцать» и «Соловьиный сад» — оставляют сильное, но часто тревожное впечатление: читатели и критики ценят их за рваный ритм, символизм и точную передачу переломного времени, хотя многим тяжело даётся их жёсткость и спорный смысл."</p>
-<h2 class="title">Оставить комментарий</h2>
+{% for review in reviews %}
+    <div class="review-item">
+        <strong>{{ review.name }}</strong>
+        <span class="review-email">{{ review.email }}</span>
+        <p>{{ review.text }}</p>
+    </div>
+{% endfor %}
 
+<h1 class="title">Оставить комментарий</h1>
 
 <form class="comment" method="POST" action="/reviews/"> <!-- По-другому не работает -->
     {% csrf_token %}

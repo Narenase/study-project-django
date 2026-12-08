@@ -14,7 +14,8 @@ def reviews(request):
             text=request.POST.get('text'),
         )
         return redirect('thanks')
-    return render(request, 'reviews.html')
+    approved = Reviews.objects.filter(is_approved=True)
+    return render(request, 'reviews.html',  {'reviews': approved})
 
 def thanks (request):
 
