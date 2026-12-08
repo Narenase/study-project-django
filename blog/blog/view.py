@@ -19,4 +19,9 @@ def post_page (request):
     return render(request, "./post_page.html")
 
 def reviews (request):
-    return HttpResponse("<h1>Отзывы</h1>")
+    title = "Отзывы"
+    return render(request, "./reviews.html")
+
+def thanks (request):
+    title = "Отзывы"
+    return render(request, "./thanks.html")

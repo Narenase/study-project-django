@@ -1,14 +1,18 @@
 body {
     font-family: Verdana, Geneva, Tahoma, sans-serif;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
 }
 
 .menu ul {
     display: flex;
     justify-content: center;
-    gap: 50px;
     list-style: none;
-    padding: 20px;
     text-decoration: underline;
+    gap: 50px;
+    padding: 20px;
+
 }
 
 .center-img {
@@ -27,18 +31,69 @@ body {
     font-size: 10px;
     letter-spacing: 2px;
     color: rgb(130, 130, 130);
+    padding: 2%;
 }
 
 .text {
     max-width: 600px;
     margin: auto;
     text-align: center;
-    padding-top: 30px;
+    padding: 10%;
 }
 
-footer {
+.poem {
+    background-color: #4639fa;
+    color: #f0f0f0;
+    padding: 10%;
+    max-width: 100%;
+    text-align: center;
+}
+
+.footer {
+    margin-top: auto;
+    padding: 20px;
     background-color: #f0f0f0;
-    margin-top: 50px;
     text-align: center;
     font-size: 12px;
+    color: #444;
 }
+
+.comment {
+    max-width: 400px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.comment input,
+.comment textarea {
+    width: 100%;
+    margin-bottom: 12px;
+    padding: 1%;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+}
+
+.comment textarea {
+    height: 100px;
+    resize: vertical;
+}
+
+.comment button {
+    padding: 10px 20px;
+    background-color: gray;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.comment button:hover {
+    background-color: #555;
+ }

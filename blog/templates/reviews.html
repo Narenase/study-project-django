@@ -1,0 +1,30 @@
+{% extends 'base.html' %}
+
+{% block title %}Отзывы{% endblock %}
+
+{% block content %}
+<h2 class="subtitle">Отзывы</h2>
+<p class="text">Иван Иванов: "Поэмы Александра Блока — прежде всего «Двенадцать» и «Соловьиный сад» — оставляют сильное, но часто тревожное впечатление: читатели и критики ценят их за рваный ритм, символизм и точную передачу переломного времени, хотя многим тяжело даётся их жёсткость и спорный смысл."</p>
+<h2 class="title">Оставить комментарий</h2>
+
+
+<form class="comment" method="POST" action="/reviews/"> <!-- По-другому не работает -->
+    {% csrf_token %}
+    <p>
+        <label>Имя:</label><br>
+        <input type="text" name="name">
+    </p>
+    <p>
+        <label>Почта:</label><br>
+        <input type="email" name="email">
+    </p>
+
+    <p>
+        <label>Комментарий:</label><br>
+        <textarea name="text" rows="4" cols="40"></textarea>
+    </p>
+
+    <button type="submit">Отправить</button>
+</form>
+
+{% endblock %}
